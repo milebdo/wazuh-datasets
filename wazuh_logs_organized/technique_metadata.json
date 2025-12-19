@@ -1,0 +1,608 @@
+{
+  "generated_at": "2025-12-17T15:36:50.502362",
+  "total_techniques": 45,
+  "techniques": [
+    {
+      "id": "T1595.001",
+      "name": "Scanning IP Blocks",
+      "description": "Adversaries may scan victim IP blocks to gather information that can be used during targeting. Public IP addresses may be allocated to organizations by block, or a range of sequential addresses.\n\nAdve",
+      "framework": "enterprise",
+      "tactic": "Reconnaissance",
+      "tactics": [
+        "Reconnaissance"
+      ],
+      "mitigation_count": 1,
+      "stix_id": "attack-pattern--db8f5003-3b20-48f0-9b76-123e44208120",
+      "log_count": 333
+    },
+    {
+      "id": "T1590",
+      "name": "Gather Victim Network Information",
+      "description": "Adversaries may gather information about the victim's networks that can be used during targeting. Information about networks may include a variety of details, including administrative data (ex: IP ran",
+      "framework": "enterprise",
+      "tactic": "Reconnaissance",
+      "tactics": [
+        "Reconnaissance"
+      ],
+      "mitigation_count": 1,
+      "stix_id": "attack-pattern--9d48cab2-7929-4812-ad22-f536665f0109",
+      "log_count": 333
+    },
+    {
+      "id": "T1011",
+      "name": "Exfiltration Over Other Network Medium",
+      "description": "Adversaries may attempt to exfiltrate data over a different network medium than the command and control channel. If the command and control network is a wired Internet connection, the exfiltration may",
+      "framework": "enterprise",
+      "tactic": "Exfiltration",
+      "tactics": [
+        "Exfiltration"
+      ],
+      "mitigation_count": 2,
+      "stix_id": "attack-pattern--51ea26b1-ff1e-4faa-b1a0-1114cd298c87",
+      "log_count": 333
+    },
+    {
+      "id": "T1574.007",
+      "name": "Path Interception by PATH Environment Variable",
+      "description": "Adversaries may execute their own malicious payloads by hijacking environment variables used to load libraries. The PATH environment variable contains a list of directories (User and System) that the ",
+      "framework": "enterprise",
+      "tactic": "Persistence",
+      "tactics": [
+        "Persistence",
+        "Privilege Escalation",
+        "Defense Evasion"
+      ],
+      "mitigation_count": 3,
+      "stix_id": "attack-pattern--0c2d00da-7742-49e7-9928-4514e5075d32",
+      "log_count": 333
+    },
+    {
+      "id": "T1593.001",
+      "name": "Social Media",
+      "description": "Adversaries may search social media for information about victims that can be used during targeting. Social media sites may contain various information about a victim organization, such as business an",
+      "framework": "enterprise",
+      "tactic": "Reconnaissance",
+      "tactics": [
+        "Reconnaissance"
+      ],
+      "mitigation_count": 1,
+      "stix_id": "attack-pattern--bbe5b322-e2af-4a5e-9625-a4e62bf84ed3",
+      "log_count": 334
+    },
+    {
+      "id": "T1176",
+      "name": "Browser Extensions",
+      "description": "Adversaries may abuse Internet browser extensions to establish persistent access to victim systems. Browser extensions or plugins are small programs that can add functionality and customize aspects of",
+      "framework": "enterprise",
+      "tactic": "Persistence",
+      "tactics": [
+        "Persistence"
+      ],
+      "mitigation_count": 5,
+      "stix_id": "attack-pattern--389735f1-f21c-4208-b8f0-f8031e7169b8",
+      "log_count": 333
+    },
+    {
+      "id": "T1213.001",
+      "name": "Confluence",
+      "description": "\nAdversaries may leverage Confluence repositories to mine valuable information. Often found in development environments alongside Atlassian JIRA, Confluence is generally used to store development-rela",
+      "framework": "enterprise",
+      "tactic": "Collection",
+      "tactics": [
+        "Collection"
+      ],
+      "mitigation_count": 3,
+      "stix_id": "attack-pattern--7ad38ef1-381a-406d-872a-38b136eb5ecc",
+      "log_count": 333
+    },
+    {
+      "id": "T1218.008",
+      "name": "Odbcconf",
+      "description": "Adversaries may abuse odbcconf.exe to proxy execution of malicious payloads. Odbcconf.exe is a Windows utility that allows you to configure Open Database Connectivity (ODBC) drivers and data source na",
+      "framework": "enterprise",
+      "tactic": "Defense Evasion",
+      "tactics": [
+        "Defense Evasion"
+      ],
+      "mitigation_count": 2,
+      "stix_id": "attack-pattern--6e3bd510-6b33-41a4-af80-2d80f3ee0071",
+      "log_count": 333
+    },
+    {
+      "id": "T1574.013",
+      "name": "KernelCallbackTable",
+      "description": "Adversaries may abuse the <code>KernelCallbackTable</code> of a process to hijack its execution flow in order to run their own payloads.(Citation: Lazarus APT January 2022)(Citation: FinFisher exposed",
+      "framework": "enterprise",
+      "tactic": "Persistence",
+      "tactics": [
+        "Persistence",
+        "Privilege Escalation",
+        "Defense Evasion"
+      ],
+      "mitigation_count": 1,
+      "stix_id": "attack-pattern--a4657bc9-d22f-47d2-a7b7-dd6ec33f3dde",
+      "log_count": 333
+    },
+    {
+      "id": "T1048",
+      "name": "Exfiltration Over Alternative Protocol",
+      "description": "Adversaries may steal data by exfiltrating it over a different protocol than that of the existing command and control channel. The data may also be sent to an alternate network location from the main ",
+      "framework": "enterprise",
+      "tactic": "Exfiltration",
+      "tactics": [
+        "Exfiltration"
+      ],
+      "mitigation_count": 6,
+      "stix_id": "attack-pattern--a19e86f8-1c0a-4fea-8407-23b73d615776",
+      "log_count": 333
+    },
+    {
+      "id": "T1567.002",
+      "name": "Exfiltration to Cloud Storage",
+      "description": "Adversaries may exfiltrate data to a cloud storage service rather than over their primary command and control channel. Cloud storage services allow for the storage, edit, and retrieval of data from a ",
+      "framework": "enterprise",
+      "tactic": "Exfiltration",
+      "tactics": [
+        "Exfiltration"
+      ],
+      "mitigation_count": 1,
+      "stix_id": "attack-pattern--bf1b6176-597c-4600-bfcd-ac989670f96b",
+      "log_count": 334
+    },
+    {
+      "id": "T1546.006",
+      "name": "LC_LOAD_DYLIB Addition",
+      "description": "Adversaries may establish persistence by executing malicious content triggered by the execution of tainted binaries. Mach-O binaries have a series of headers that are used to perform certain operation",
+      "framework": "enterprise",
+      "tactic": "Privilege Escalation",
+      "tactics": [
+        "Privilege Escalation",
+        "Persistence"
+      ],
+      "mitigation_count": 3,
+      "stix_id": "attack-pattern--10ff21b9-5a01-4268-a1b5-3b55015f1847",
+      "log_count": 333
+    },
+    {
+      "id": "T1543.001",
+      "name": "Launch Agent",
+      "description": "Adversaries may create or modify launch agents to repeatedly execute malicious payloads as part of persistence. When a user logs in, a per-user launchd process is started which loads the parameters fo",
+      "framework": "enterprise",
+      "tactic": "Persistence",
+      "tactics": [
+        "Persistence",
+        "Privilege Escalation"
+      ],
+      "mitigation_count": 1,
+      "stix_id": "attack-pattern--d10cbd34-42e3-45c0-84d2-535a09849584",
+      "log_count": 333
+    },
+    {
+      "id": "T1218",
+      "name": "System Binary Proxy Execution",
+      "description": "Adversaries may bypass process and/or signature-based defenses by proxying execution of malicious content with signed, or otherwise trusted, binaries. Binaries used in this technique are often Microso",
+      "framework": "enterprise",
+      "tactic": "Defense Evasion",
+      "tactics": [
+        "Defense Evasion"
+      ],
+      "mitigation_count": 6,
+      "stix_id": "attack-pattern--457c7820-d331-465a-915e-42f85500ccc4",
+      "log_count": 333
+    },
+    {
+      "id": "T1078.002",
+      "name": "Domain Accounts",
+      "description": "Adversaries may obtain and abuse credentials of a domain account as a means of gaining Initial Access, Persistence, Privilege Escalation, or Defense Evasion.(Citation: TechNet Credential Theft) Domain",
+      "framework": "enterprise",
+      "tactic": "Defense Evasion",
+      "tactics": [
+        "Defense Evasion",
+        "Persistence",
+        "Privilege Escalation",
+        "Initial Access"
+      ],
+      "mitigation_count": 5,
+      "stix_id": "attack-pattern--c3d4bdd9-2cfe-4a80-9d0c-07a29ecdce8f",
+      "log_count": 333
+    },
+    {
+      "id": "T1418",
+      "name": "Software Discovery",
+      "description": "Adversaries may attempt to get a listing of applications that are installed on a device. Adversaries may use the information from [Software Discovery](https://attack.mitre.org/techniques/T1418) during",
+      "framework": "mobile",
+      "tactic": "Discovery",
+      "tactics": [
+        "Discovery"
+      ],
+      "mitigation_count": 2,
+      "stix_id": "attack-pattern--198ce408-1470-45ee-b47f-7056050d4fc2",
+      "log_count": 333
+    },
+    {
+      "id": "T1627.001",
+      "name": "Geofencing",
+      "description": "Adversaries may use a device’s geographical location to limit certain malicious behaviors. For example, malware operators may limit the distribution of a second stage payload to certain geographic reg",
+      "framework": "mobile",
+      "tactic": "Defense Evasion",
+      "tactics": [
+        "Defense Evasion"
+      ],
+      "mitigation_count": 2,
+      "stix_id": "attack-pattern--e422b6fa-4739-46b9-992e-82f1b350c780",
+      "log_count": 333
+    },
+    {
+      "id": "T1661",
+      "name": "Application Versioning",
+      "description": "An adversary may push an update to a previously benign application to add malicious code. This can be accomplished by pushing an initially benign, functional application to a trusted application store",
+      "framework": "mobile",
+      "tactic": "Initial Access",
+      "tactics": [
+        "Initial Access",
+        "Defense Evasion"
+      ],
+      "mitigation_count": 2,
+      "stix_id": "attack-pattern--28fdd23d-aee3-4afe-bc3f-5f1f52929258",
+      "log_count": 333
+    },
+    {
+      "id": "T1417.002",
+      "name": "GUI Input Capture",
+      "description": "Adversaries may mimic common operating system GUI components to prompt users for sensitive information with a seemingly legitimate prompt. The operating system and installed applications often have le",
+      "framework": "mobile",
+      "tactic": "Credential Access",
+      "tactics": [
+        "Credential Access",
+        "Collection"
+      ],
+      "mitigation_count": 2,
+      "stix_id": "attack-pattern--4c58b7c6-a839-4789-bda9-9de33e4d4512",
+      "log_count": 333
+    },
+    {
+      "id": "T1634",
+      "name": "Credentials from Password Store",
+      "description": "Adversaries may search common password storage locations to obtain user credentials. Passwords can be stored in several places on a device, depending on the operating system or application holding the",
+      "framework": "mobile",
+      "tactic": "Credential Access",
+      "tactics": [
+        "Credential Access"
+      ],
+      "mitigation_count": 3,
+      "stix_id": "attack-pattern--cc6e0637-76d2-4af3-a604-9d8d3ff8a6b3",
+      "log_count": 335
+    },
+    {
+      "id": "T1417.001",
+      "name": "Keylogging",
+      "description": "Adversaries may log user keystrokes to intercept credentials or other information from the user as the user types them.\n\nSome methods of keylogging include:\n\n* Masquerading as a legitimate third-party",
+      "framework": "mobile",
+      "tactic": "Collection",
+      "tactics": [
+        "Collection",
+        "Credential Access"
+      ],
+      "mitigation_count": 2,
+      "stix_id": "attack-pattern--b1c95426-2550-4621-8028-ceebf28b3a47",
+      "log_count": 334
+    },
+    {
+      "id": "T1422.002",
+      "name": "Wi-Fi Discovery",
+      "description": "Adversaries may search for information about Wi-Fi networks, such as network names and passwords, on compromised systems. Adversaries may use Wi-Fi information as part of [Discovery](https://attack.mi",
+      "framework": "mobile",
+      "tactic": "Discovery",
+      "tactics": [
+        "Discovery"
+      ],
+      "mitigation_count": 1,
+      "stix_id": "attack-pattern--be63612f-a48f-44f2-a7a6-1763509fcf80",
+      "log_count": 333
+    },
+    {
+      "id": "T1626",
+      "name": "Abuse Elevation Control Mechanism",
+      "description": "Adversaries may circumvent mechanisms designed to control elevated privileges to gain higher-level permissions. Most modern systems contain native elevation control mechanisms that are intended to lim",
+      "framework": "mobile",
+      "tactic": "Privilege Escalation",
+      "tactics": [
+        "Privilege Escalation"
+      ],
+      "mitigation_count": 1,
+      "stix_id": "attack-pattern--08ea902d-ecb5-47ed-a453-2798057bb2d3",
+      "log_count": 333
+    },
+    {
+      "id": "T1407",
+      "name": "Download New Code at Runtime",
+      "description": "Adversaries may download and execute dynamic code not included in the original application package after installation. This technique is primarily used to evade static analysis checks and pre-publicat",
+      "framework": "mobile",
+      "tactic": "Defense Evasion",
+      "tactics": [
+        "Defense Evasion"
+      ],
+      "mitigation_count": 1,
+      "stix_id": "attack-pattern--6c49d50f-494d-4150-b774-a655022d20a6",
+      "log_count": 334
+    },
+    {
+      "id": "T1634.001",
+      "name": "Keychain",
+      "description": "Adversaries may collect keychain data from an iOS device to acquire credentials. Keychains are the built-in way for iOS to keep track of users' passwords and credentials for many services and features",
+      "framework": "mobile",
+      "tactic": "Credential Access",
+      "tactics": [
+        "Credential Access"
+      ],
+      "mitigation_count": 3,
+      "stix_id": "attack-pattern--8605a0ec-b44a-4e98-a7fc-87d4bd3acb66",
+      "log_count": 334
+    },
+    {
+      "id": "T1635.001",
+      "name": "URI Hijacking",
+      "description": "Adversaries may register Uniform Resource Identifiers (URIs) to intercept sensitive data. \n\nApplications regularly register URIs with the operating system to act as a response handler for various acti",
+      "framework": "mobile",
+      "tactic": "Credential Access",
+      "tactics": [
+        "Credential Access"
+      ],
+      "mitigation_count": 3,
+      "stix_id": "attack-pattern--789ef15a-34d9-4b32-a779-8cbbc9eb32f5",
+      "log_count": 333
+    },
+    {
+      "id": "T1456",
+      "name": "Drive-By Compromise",
+      "description": "Adversaries may gain access to a system through a user visiting a website over the normal course of browsing. With this technique, the user's web browser is typically targeted for exploitation, but ad",
+      "framework": "mobile",
+      "tactic": "Initial Access",
+      "tactics": [
+        "Initial Access"
+      ],
+      "mitigation_count": 1,
+      "stix_id": "attack-pattern--fd339382-bfec-4bf0-8d47-1caedc9e7e57",
+      "log_count": 333
+    },
+    {
+      "id": "T1422",
+      "name": "System Network Configuration Discovery",
+      "description": "Adversaries may look for details about the network configuration and settings, such as IP and/or MAC addresses, of devices they access or through information discovery of remote systems. \n\nAdversaries",
+      "framework": "mobile",
+      "tactic": "Discovery",
+      "tactics": [
+        "Discovery"
+      ],
+      "mitigation_count": 1,
+      "stix_id": "attack-pattern--d4536441-1bcc-49fa-80ae-a596ed3f7ffd",
+      "log_count": 333
+    },
+    {
+      "id": "T1541",
+      "name": "Foreground Persistence",
+      "description": "Adversaries may abuse Android's `startForeground()` API method to maintain continuous sensor access. Beginning in Android 9, idle applications running in the background no longer have access to device",
+      "framework": "mobile",
+      "tactic": "Defense Evasion",
+      "tactics": [
+        "Defense Evasion",
+        "Persistence"
+      ],
+      "mitigation_count": 1,
+      "stix_id": "attack-pattern--648f8051-1a35-46d3-b1d8-3a3f5cf2cc8e",
+      "log_count": 333
+    },
+    {
+      "id": "T1642",
+      "name": "Endpoint Denial of Service",
+      "description": "Adversaries may perform Endpoint Denial of Service (DoS) attacks to degrade or block the availability of services to users.\n\nOn Android versions prior to 7, apps can abuse Device Administrator access ",
+      "framework": "mobile",
+      "tactic": "Impact",
+      "tactics": [
+        "Impact"
+      ],
+      "mitigation_count": 2,
+      "stix_id": "attack-pattern--eb6cf439-1bcb-4d10-bc68-1eed844ed7b3",
+      "log_count": 333
+    },
+    {
+      "id": "T0835",
+      "name": "Manipulate I/O Image",
+      "description": "Adversaries may manipulate the I/O image of PLCs through various means to prevent them from functioning as expected. Methods of I/O image manipulation may include overriding the I/O table via direct m",
+      "framework": "ics",
+      "tactic": "Inhibit-Response-Function",
+      "tactics": [
+        "Inhibit-Response-Function"
+      ],
+      "mitigation_count": 1,
+      "stix_id": "attack-pattern--36e9f5bc-ac13-4da4-a2f4-01f4877d9004",
+      "log_count": 334
+    },
+    {
+      "id": "T0805",
+      "name": "Block Serial COM",
+      "description": "Adversaries may block access to serial COM to prevent instructions or configurations from reaching target devices. Serial Communication ports (COM) allow communication with control system devices. Dev",
+      "framework": "ics",
+      "tactic": "Inhibit-Response-Function",
+      "tactics": [
+        "Inhibit-Response-Function"
+      ],
+      "mitigation_count": 3,
+      "stix_id": "attack-pattern--1c478716-71d9-46a4-9a53-fa5d576adb60",
+      "log_count": 333
+    },
+    {
+      "id": "T0855",
+      "name": "Unauthorized Command Message",
+      "description": "Adversaries may send unauthorized command messages to instruct control system assets to perform actions outside of their intended functionality, or without the logical preconditions to trigger their e",
+      "framework": "ics",
+      "tactic": "Impair-Process-Control",
+      "tactics": [
+        "Impair-Process-Control"
+      ],
+      "mitigation_count": 6,
+      "stix_id": "attack-pattern--40b300ba-f553-48bf-862e-9471b220d455",
+      "log_count": 335
+    },
+    {
+      "id": "T0887",
+      "name": "Wireless Sniffing",
+      "description": "Adversaries may seek to capture radio frequency (RF) communication used for remote control and reporting in distributed environments. RF communication frequencies vary between 3 kHz to 300 GHz, althou",
+      "framework": "ics",
+      "tactic": "Discovery",
+      "tactics": [
+        "Discovery",
+        "Collection"
+      ],
+      "mitigation_count": 2,
+      "stix_id": "attack-pattern--0fe075d5-beac-4d02-b93e-0f874997db72",
+      "log_count": 334
+    },
+    {
+      "id": "T0859",
+      "name": "Valid Accounts",
+      "description": "Adversaries may steal the credentials of a specific user or service account using credential access techniques. In some cases, default credentials for control system devices may be publicly available.",
+      "framework": "ics",
+      "tactic": "Persistence",
+      "tactics": [
+        "Persistence",
+        "Lateral Movement"
+      ],
+      "mitigation_count": 10,
+      "stix_id": "attack-pattern--cd2c76a4-5e23-4ca5-9c40-d5e0604f7101",
+      "log_count": 333
+    },
+    {
+      "id": "T0814",
+      "name": "Denial of Service",
+      "description": "Adversaries may perform Denial-of-Service (DoS) attacks to disrupt expected device functionality. Examples of DoS attacks include overwhelming the target device with a high volume of requests in a sho",
+      "framework": "ics",
+      "tactic": "Inhibit-Response-Function",
+      "tactics": [
+        "Inhibit-Response-Function"
+      ],
+      "mitigation_count": 1,
+      "stix_id": "attack-pattern--1b22b676-9347-4c55-9a35-ef0dc653db5b",
+      "log_count": 333
+    },
+    {
+      "id": "T0801",
+      "name": "Monitor Process State",
+      "description": "Adversaries may gather information about the physical process state. This information may be used to gain more information about the process itself or used as a trigger for malicious actions. The sour",
+      "framework": "ics",
+      "tactic": "Collection",
+      "tactics": [
+        "Collection"
+      ],
+      "mitigation_count": 1,
+      "stix_id": "attack-pattern--2d0d40ad-22fa-4cc8-b264-072557e1364b",
+      "log_count": 333
+    },
+    {
+      "id": "T0863",
+      "name": "User Execution",
+      "description": "Adversaries may rely on a targeted organizations user interaction for the execution of malicious code. User interaction may consist of installing applications, opening email attachments, or granting h",
+      "framework": "ics",
+      "tactic": "Execution",
+      "tactics": [
+        "Execution"
+      ],
+      "mitigation_count": 6,
+      "stix_id": "attack-pattern--2736b752-4ec5-4421-a230-8977dea7649c",
+      "log_count": 334
+    },
+    {
+      "id": "T0884",
+      "name": "Connection Proxy",
+      "description": "Adversaries may use a connection proxy to direct network traffic between systems or act as an intermediary for network communications.\n\nThe definition of a proxy can also be expanded to encompass trus",
+      "framework": "ics",
+      "tactic": "Command and Control",
+      "tactics": [
+        "Command and Control"
+      ],
+      "mitigation_count": 4,
+      "stix_id": "attack-pattern--d67adac8-e3b9-44f9-9e6d-6c2a7d69dbe4",
+      "log_count": 333
+    },
+    {
+      "id": "T0803",
+      "name": "Block Command Message",
+      "description": "Adversaries may block a command message from reaching its intended target to prevent command execution. In OT networks, command messages are sent to provide instructions to control system devices. A b",
+      "framework": "ics",
+      "tactic": "Inhibit-Response-Function",
+      "tactics": [
+        "Inhibit-Response-Function"
+      ],
+      "mitigation_count": 3,
+      "stix_id": "attack-pattern--008b8f56-6107-48be-aa9f-746f927dbb61",
+      "log_count": 334
+    },
+    {
+      "id": "T0868",
+      "name": "Detect Operating Mode",
+      "description": "Adversaries may gather information about a PLCs or controllers current operating mode. Operating modes dictate what change or maintenance functions can be manipulated and are often controlled by a key",
+      "framework": "ics",
+      "tactic": "Collection",
+      "tactics": [
+        "Collection"
+      ],
+      "mitigation_count": 8,
+      "stix_id": "attack-pattern--2aa406ed-81c3-4c1d-ba83-cfbee5a2847a",
+      "log_count": 333
+    },
+    {
+      "id": "T0886",
+      "name": "Remote Services",
+      "description": "Adversaries may leverage remote services to move between assets and network segments. These services are often used to allow operators to interact with systems remotely within the network, some exampl",
+      "framework": "ics",
+      "tactic": "Initial Access",
+      "tactics": [
+        "Initial Access",
+        "Lateral Movement"
+      ],
+      "mitigation_count": 9,
+      "stix_id": "attack-pattern--e1f9cdd2-9511-4fca-90d7-f3e92cfdd0bf",
+      "log_count": 333
+    },
+    {
+      "id": "T0807",
+      "name": "Command-Line Interface",
+      "description": "Adversaries may utilize command-line interfaces (CLIs) to interact with systems and execute commands. CLIs provide a means of interacting with computer systems and are a common feature across many typ",
+      "framework": "ics",
+      "tactic": "Execution",
+      "tactics": [
+        "Execution"
+      ],
+      "mitigation_count": 2,
+      "stix_id": "attack-pattern--24a9253e-8948-4c98-b751-8e2aee53127c",
+      "log_count": 334
+    },
+    {
+      "id": "T0839",
+      "name": "Module Firmware",
+      "description": "Adversaries may install malicious or vulnerable firmware onto modular hardware devices. Control system devices often contain modular hardware devices. These devices may have their own set of firmware ",
+      "framework": "ics",
+      "tactic": "Persistence",
+      "tactics": [
+        "Persistence",
+        "Impair-Process-Control"
+      ],
+      "mitigation_count": 12,
+      "stix_id": "attack-pattern--efbf7888-f61b-4572-9c80-7e2965c60707",
+      "log_count": 333
+    },
+    {
+      "id": "T0885",
+      "name": "Commonly Used Port",
+      "description": "Adversaries may communicate over a commonly used port to bypass firewalls or network detection systems and to blend in with normal network activity, to avoid more detailed inspection. They may use the",
+      "framework": "ics",
+      "tactic": "Command and Control",
+      "tactics": [
+        "Command and Control"
+      ],
+      "mitigation_count": 4,
+      "stix_id": "attack-pattern--e6c31185-8040-4267-83d3-b217b8a92f07",
+      "log_count": 334
+    }
+  ]
+}
